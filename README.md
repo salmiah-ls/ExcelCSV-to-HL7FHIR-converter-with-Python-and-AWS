@@ -39,18 +39,9 @@ csv-to-fhir/<br/>
 │<br/>
 ├── data/<br/>
 │   ├── raw/<br/>
-│   │   └── lab_data.csv<br/>
-│   │<br/>
 │   └── output/<br/>
-│       └── fhir_output.json<br/>
 │<br/>
-├── tests/<br/>
-│   ├── test_transform.py<br/>
-│   └── test_validate.py<br/>
-│<br/>
-├── requirements.txt<br/>
-├── .env.example<br/>
-└── README.md<br/>
+└── requirements.txt<br/>
 <br/>
 <b>Project workflow:</b><br/>
 <img src="https://github.com/salmiah-ls/ExcelCSV-to-HL7FHIR-converter-with-Python/blob/main/images/aws-pipeline.png" width="600"></img><br/>
