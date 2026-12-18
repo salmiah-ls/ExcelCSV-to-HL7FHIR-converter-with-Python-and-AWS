@@ -52,12 +52,13 @@ csv-to-fhir/<br/>
 ├── .env.example<br/>
 └── README.md<br/>
 <br/>
-<b>Project workflow:</b>
+<b>Project workflow:</b><br/>
+<img src="https://github.com/salmiah-ls/ExcelCSV-to-HL7FHIR-converter-with-Python/blob/main/images/aws-pipeline.png" width="600"></img><br/>
 1. Upload laboratory CSV files to Amazon S3.
 2. Send conversion requests through Amazon SQS.
 3. AWS Lambda processes queued jobs.
 4. Python transforms laboratory records into FHIR Observation resources.
-5 .Validate and store generated FHIR JSON in Amazon S3.
+5. Validate and store generated FHIR JSON in Amazon S3.
 
 This project explores real-world challenges in healthcare interoperability and data engineering, including raw data handling, terminology mapping, FHIR validation, asynchronous processing, and scalable serverless architecture.
 
