@@ -1,4 +1,4 @@
-# Excel/CSV to HL7 FHIR Converter with Python& AWS
+# Excel/CSV to HL7 FHIR Converter with Python & AWS
 
 Currently developing a healthcare data engineering project inspired by Indonesia’s SATUSEHAT ecosystem.
 
