@@ -4,8 +4,10 @@ Currently developing a healthcare data engineering project inspired by Indonesia
 
 The project focuses on transforming raw laboratory data (Excel/CSV) into HL7 FHIR-compliant resources ready for integration into national healthcare platforms.
 
-HL7 FHIR (Fast Healthcare Interoperability Resources) is a healthcare data standard designed to enable interoperable and structured exchange of medical information between healthcare systems.
-
+HL7 FHIR (Fast Healthcare Interoperability Resources) is a healthcare data standard designed to enable interoperable and structured exchange of medical information between healthcare systems.<br/>
+<br/>
+<img src="https://github.com/salmiah-ls/ExcelCSV-to-HL7FHIR-converter-with-Python/blob/main/images/tech-stack.png" alt="Technology Stack" width="800"></img>
+<br/><br/>
 <b>Main components:</b>
 - Python for data processing and transformation
 - FHIR Observation resource mapping
